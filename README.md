@@ -2,7 +2,7 @@
 **Asignatura:** Taller de Interfaces (2026) | Universidad Adolfo Ibáñez  
 **Estudiante:** Martín Donoso  
 **Profesor:** Jorge Forero  
-**Aplicación Web:** [Ver Sonificador Desplegado](https://martindonoso2005-cell.github.io/Sonificador-2.0/)  
+**Aplicación Web:** [Ver Sonificador Desplegado](https://martindonoso2005-cell.github.io/Sonificador-imagenes/)  
 
 ---
 
