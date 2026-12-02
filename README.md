@@ -6,6 +6,29 @@
 
 ---
 
+## Objetivos
+- Convertir una **imagen** en sonido en tiempo real, recorriéndola como un escáner.
+- Definir un mapeo entre la posición y el color de los píxeles y parámetros del sonido (altura, timbre y volumen).
+- Dar al usuario control sobre la velocidad, el volumen, la cantidad de voces y la imagen que se escucha.
+
+## Público y contexto de uso
+Personas interesadas en la divulgación científica y en el arte sonoro, por ejemplo visitantes de una exposición sobre el espacio que quieren "escuchar" una foto astronómica, como en las sonificaciones de la NASA. También sirve para personas con baja visión, que pueden percibir la composición de una imagen por el oído. Se usa en un computador con audífonos.
+
+## Tecnologías
+- **Web Audio API** (osciladores, ganancias y compresor dinámico) para la síntesis aditiva.
+- **Canvas 2D** (`getImageData`) para leer los píxeles de cada columna.
+- **HTML, CSS y JavaScript** sin librerías, con la tipografía *Press Start 2P*.
+- Publicado con **GitHub Pages**.
+
+## Cómo usarlo
+1. Abre la [aplicación publicada](https://martindonoso2005-cell.github.io/Sonificador-imagenes/) en un computador y usa audífonos.
+2. Toca **Iniciar sonificación**.
+3. Si quieres, carga tu propia imagen y ajusta el volumen, la velocidad y las voces.
+
+En local, descarga el repositorio y abre `index.html`. No necesita instalación.
+
+---
+
 ## 1. Descripción del Proyecto
 Herramienta web interactiva desarrollada para la traducción algorítmica de matrices de píxeles bidimensionales a síntesis de audio en tiempo real. Inspirado en las técnicas de sonificación espacial de la NASA y el Telescopio Espacial James Webb (JWST), el sistema escanea visualmente la imagen columna por columna mediante síntesis aditiva polifónica.
 
@@ -69,6 +92,17 @@ La interfaz ofrece control total sobre los parámetros de renderizado sonoro en 
        ├── SÍ ──► Detener y reiniciar X = 0
        └── NO ──► Siguiente frame
 ```
+
+---
+
+## Proceso e iteraciones
+1. **Referente:** las sonificaciones de imágenes del telescopio James Webb publicadas por la NASA.
+2. **Barrido:** un cabezal recorre la imagen de izquierda a derecha, como el eje del tiempo.
+3. **Mapeo por color:** los canales R, G y B controlan cada uno un parámetro distinto (sección 2). La altura se fijó a una **escala pentatónica** para que cualquier imagen suene armónica y no como ruido.
+4. **Control del usuario:** se agregaron la carga de imágenes propias, la velocidad, el volumen y la cantidad de voces, y un compresor al final para evitar saturación con muchas voces.
+5. **Ajustes de la interfaz:** varias versiones de `index.html` entre agosto y septiembre, hasta llegar al estilo retro común del portafolio.
+
+![Interfaz del sonificador](docs/interfaz.jpg)
 
 ---
 
